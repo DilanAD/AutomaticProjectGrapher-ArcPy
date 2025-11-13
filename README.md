@@ -93,7 +93,7 @@ Gestor GIS | Desarrollador de Automatización con Python
 Desarrollado dentro del área GIS de **Celsia Energía**.
 
 🌐 [Perfil de LinkedIn](https://www.linkedin.com/in/dillan-diaz?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BdG1SS2ClQfmY5gq1EN%2BqFw%3D%3D)  
-💻 [Perfil de GitHub](https://github.com/yourusername)
+💻 [Perfil de GitHub](https://github.com/DilanAD)
 
   
 > Todos los nombres de capas, usuarios y rutas corporativas han sido adaptados para su publicación pública.
